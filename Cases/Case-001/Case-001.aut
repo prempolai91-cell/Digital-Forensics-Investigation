@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2026/07/17 10:42:19 (IST)</CreatedDate>
+  <ModifiedDate>2026/07/17 10:42:22 (IST)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.23.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.23.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>case-001_20260717_104219</Name>
+    <DisplayName>Case-001</DisplayName>
+    <Number>DFIR-001</Number>
+    <Examiner>Prem Polai</Examiner>
+    <ExaminerPhone/>
+    <ExaminerEmail/>
+    <CaseNotes>Digital forensic investigation to analyze a disk image, recover deleted files, examine user activity, and document forensic findings using Autopsy.</CaseNotes>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>

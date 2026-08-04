@@ -1,0 +1,7 @@
+Digital Forensic Investigation
+
+Case ID: DF001
+Examiner: Prem Polai
+
+This evidence was collected for internship purposes.
+The files are used to demonstrate digital forensic analysis using Autopsy and FTK Imager.

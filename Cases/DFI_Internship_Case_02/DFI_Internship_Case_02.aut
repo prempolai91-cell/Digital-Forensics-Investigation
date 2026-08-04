@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2026/08/04 15:19:29 (IST)</CreatedDate>
+  <ModifiedDate>2026/08/04 15:19:30 (IST)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.23.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.23.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>dfi_internship_case_02_20260804_151929</Name>
+    <DisplayName>DFI_Internship_Case_02</DisplayName>
+    <Number>DF001</Number>
+    <Examiner>Prem Polai</Examiner>
+    <ExaminerPhone>7870391315</ExaminerPhone>
+    <ExaminerEmail>prempolai91@gmail.com</ExaminerEmail>
+    <CaseNotes>Digital Forensic Investigation Internship Project</CaseNotes>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>

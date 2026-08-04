@@ -1,0 +1,30 @@
+﻿Created By Exterro® FTK® Imager 4.7.3.81 
+
+Case Information: 
+Acquired using: ADI4.7.3.81
+Case Number: DF001
+Evidence Number: 001
+Unique Description: Internship Evidence
+Examiner: Prem Polai
+Notes: Digital Forensic Investigation Project
+
+--------------------------------------------------------------
+
+Information for D:\Digital-Forensics-Investigation\Digital-Forensics-Investigation\Cases\Evidence_Image.ad1:
+[Computed Hashes]
+ MD5 checksum:    0f32160cd0d1abd8f8d6dae39ba1c48d
+ SHA1 checksum:   da7fa36a3c805f28a38dcfd50b419bbcaaa299cd
+
+Image information:
+ Acquisition started:   Tue Aug  4 15:13:56 2026
+ Acquisition finished:  Tue Aug  4 15:13:56 2026
+ Segment list:
+  D:\Digital-Forensics-Investigation\Digital-Forensics-Investigation\Cases\Evidence_Image.ad1
+ COMPUTED HASH :  0f32160cd0d1abd8f8d6dae39ba1c48d
+ COMPUTED HASH :  da7fa36a3c805f28a38dcfd50b419bbcaaa299cd
+
+Image Verification Results:
+ Verification started:  Tue Aug  4 15:13:57 2026
+ Verification finished: Tue Aug  4 15:13:57 2026
+ MD5 checksum:    0f32160cd0d1abd8f8d6dae39ba1c48d : verified
+ SHA1 checksum:   da7fa36a3c805f28a38dcfd50b419bbcaaa299cd : verified
